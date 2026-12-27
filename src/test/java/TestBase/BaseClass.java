@@ -28,7 +28,7 @@ public static WebDriver driver;
 public Logger logger;  //Log4j
 public Properties p;
 	
-	@BeforeClass(groups= {"Sanity","Regression","Master"})
+	@BeforeClass(groups= {"Sanity","Regression","Master","Datadriven"})
 	@Parameters({"os","browser"})
 	public void setup(String os, String br) throws IOException
 	{

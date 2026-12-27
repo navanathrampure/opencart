@@ -101,6 +101,7 @@
                 <suiteXmlFiles>
                     <suiteXmlFile>master.xml</suiteXmlFile>
                 </suiteXmlFiles>
+                <groups>${groups}</groups>
             </configuration>
         </plugin>
     </plugins>
