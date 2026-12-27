@@ -87,10 +87,19 @@ public Properties p;
 		TakesScreenshot takesScreenshot = (TakesScreenshot) driver;
 		File sourceFile = takesScreenshot.getScreenshotAs(OutputType.FILE);
 		
-		String targetFilePath=System.getProperty("user.dir")+"\\screenshots\\" + tname + "_" + timeStamp + ".png";
-		File targetFile=new File(targetFilePath);
+		String targetFilePath=System.getProperty("user.dir")+File.separator + "Screenshots"
+	            + File.separator + tname + "_" + timeStamp + ".png";
 		
-		sourceFile.renameTo(targetFile);
+		
+		//File targetFile=new File(targetFilePath);
+		
+		//sourceFile.renameTo(targetFile);
+		
+		File targetFile = new File(targetFilePath);
+
+		targetFile.getParentFile().mkdirs();
+		
+		org.apache.commons.io.FileUtils.copyFile(sourceFile, targetFile);
 			
 		return targetFilePath;
 

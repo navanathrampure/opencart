@@ -8,9 +8,8 @@ test-output/
 # Extent Reports
 reports/
 
-# Screenshots
-screenshots/
-
+#Screenshots
+screenshots
 
 # Log files
 *.log
