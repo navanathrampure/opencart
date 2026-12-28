@@ -47,7 +47,7 @@ pipeline {
 			     echo 'Publishing TestNG Results'
         step([
             $class: 'Publisher',
-            reportFilenamePattern: 'test-output/testng-results.xml'
+            reportFilenamePattern: 'target/surefire-reports/testng-results.xml'
         ])
         
         // Archive Reports and Screenshots
