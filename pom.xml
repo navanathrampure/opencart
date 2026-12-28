@@ -101,10 +101,83 @@
                 <suiteXmlFiles>
                     <suiteXmlFile>master.xml</suiteXmlFile>
                 </suiteXmlFiles>
-                <groups>${testng.groups}</groups>
             </configuration>
         </plugin>
     </plugins>
 </build>
+
+
+<profiles>
+
+    <!-- All Test Cases -->
+    <profile>
+        <id>All</id>
+    </profile>
+
+    <!-- Regression Group -->
+    <profile>
+        <id>Regression</id>
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <configuration>
+                        <groups>Regression</groups>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    </profile>
+
+    <!-- Sanity Group -->
+    <profile>
+        <id>Sanity</id>
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <configuration>
+                        <groups>Sanity</groups>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    </profile>
+
+    <!-- Master Group -->
+    <profile>
+        <id>Master</id>
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <configuration>
+                        <groups>Master</groups>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    </profile>
+
+    <!-- Datadriven Group -->
+    <profile>
+        <id>Datadriven</id>
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <configuration>
+                        <groups>Datadriven</groups>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    </profile>
+
+</profiles>
 
 </project>
