@@ -96,9 +96,6 @@ public Properties p;
 		targetFile.getParentFile().mkdirs();
 		
 		sourceFile.renameTo(targetFile);
-		
-		
-		//org.apache.commons.io.FileUtils.copyFile(sourceFile, targetFile);
 			
 		return targetFilePath;
 
